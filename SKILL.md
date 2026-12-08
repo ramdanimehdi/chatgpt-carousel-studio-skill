@@ -11,7 +11,7 @@ This is the ChatGPT edition; do not substitute a Claude-specific design workflow
 ## First use
 Ask only for missing essentials: domain, audience, language/tone, name/brand, visual preferences, offer/services and links, desired CTA, timezone. Never copy the author's offers, photos, credentials or accounts. Store nonsecret preferences in the user's workspace or editor brand settings; ask before publishing them publicly.
 
-Read references/workflow.md for content and visual production. Read references/editor.md before launching or changing the editor. Read references/ghl.md only when GHL is requested.
+Read references/writing-method.md before writing any copy (it overrides older guidance). Read references/templates.md before choosing a visual design, and references/motion.md before animating slides. Read references/workflow.md for content and visual production. Read references/editor.md before launching or changing the editor. Read references/ghl.md only when GHL is requested.
 
 ## Deliver the workflow
 1. Establish one useful, specific idea and reader outcome. Honor idea-only or copy-only requests.
@@ -31,3 +31,10 @@ Prefer available connectors. Use GPT text reasoning for preparation; image gener
 ## Privacy and portability
 Keep tokens session-only or in a server secret manager, never repository/backup/client bundles/logs. User supplies their own GHL location, user and social account IDs. Never embed the author's live site identity or account settings.
 Use Node.js 22.13+ with npm; no Bash, PowerShell or absolute OS-specific paths required. Cloud deployment needs Node server support, HTTPS and access protection. Static hosting alone cannot run /api/ghl.
+
+## Templates, motion and writing (updated 8 Dec 2026)
+- Writing: follow references/writing-method.md. One problem per carousel, direct singular address, 8 content slides then the user's fixed services slide as slide 9, one CTA, caption order problem → example → step → same CTA. Examples are illustrative and labeled as such; never invent stories, results or testimonials.
+- Templates: five approved designs in references/templates.md (Comic/Meme, Cinematic Poster, Clean Authority, Diagram/System Map, Handwriting). Give each carousel of the same day a different template.
+- Motion: assets/motion holds 100 carousel-safe moves and 17 motion styles (references/motion.md). Every animated slide is fully readable on its first frame and its last frame equals the first, because Instagram loops video. Give each carousel of the same day a different motion style; one hero move per slide.
+- Preview motion without the editor: `node assets/motion/lab/render.js sheet <out>` (needs Chrome, ffmpeg and puppeteer-core). The sample images in assets/motion/lab/samples are the author's own demo slides; replace them with the user's before showing results.
+- Never upload or reuse other creators' templates, photos or posts as examples. Use the user's own material or neutral illustrative examples.
